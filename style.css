@@ -1,0 +1,120 @@
+:root {
+  --dourado: #d4af37;
+  --dourado-escuro: #b8962e;
+  --preto: #0f0f0f;
+  --branco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: var(--dourado);
+  color: var(--preto);
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, var(--dourado), var(--dourado-escuro));
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  background: var(--preto);
+}
+
+.menu a {
+  color: var(--dourado);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+section.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cards {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: var(--preto);
+  color: var(--branco);
+  padding: 22px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  background: var(--preto);
+  color: var(--dourado);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.whatsapp {
+  background: #25D366;
+  color: #fff;
+}
+
+.instagram {
+  background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
+  color: #fff;
+}
+
+.facebook {
+  background: #1877f2;
+  color: #fff;
+}
+
+.mapa {
+  background: #333;
+  color: #fff;
+}
+
+footer {
+  background: var(--preto);
+  color: var(--dourado);
+  text-align: center;
+  padding: 20px;
+}
